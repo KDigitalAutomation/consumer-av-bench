@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "collector_version": "0.1.0",
+  "evidence": "measured_local_run",
+  "case_id": "public-tts-de-v1",
+  "task": "tts",
+  "model": "piper-thorsten-emotional-medium",
+  "revision": "piper-1.9.3",
+  "backend": "onnxruntime-cpu",
+  "run_type": "cold",
+  "input_sha256": [
+    "db0a80315ecfc9e3d9b0eeb17728ccc51c9cbfa6cfb57b98ae8fad6c86cbddda"
+  ],
+  "environment": {
+    "os_family": "Linux",
+    "architecture": "x86_64",
+    "python": "3.12.16",
+    "hardware_label": "Hosted Linux x86_64 CPU; no GPU; virtualized environment"
+  },
+  "status": "completed",
+  "exit_code": 0,
+  "wall_seconds": 0.678725,
+  "wall_per_output_second": 0.082923,
+  "gpu_memory": {
+    "status": "not_requested",
+    "scope": "device-wide; not process-specific; sampled peak is a lower bound",
+    "interval_seconds": 0.5,
+    "devices": []
+  },
+  "media": {
+    "status": "ok",
+    "duration_seconds": 8.185034,
+    "streams": [
+      {
+        "type": "audio",
+        "codec": "pcm_s16le",
+        "duration_seconds": 8.185034,
+        "sample_rate": "22050",
+        "channels": 1
+      }
+    ],
+    "bytes": 361004
+  },
+  "quality_review": {
+    "speech_sync": null,
+    "identity": null,
+    "motion_naturalness": null,
+    "visual_artifacts": null,
+    "audio_quality": null
+  },
+  "limitations": [
+    "wall time is the external command duration, not model-only time",
+    "media probe is structural, not a decoded quality or lip-sync evaluation"
+  ]
+}
